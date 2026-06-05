@@ -1,0 +1,40 @@
+
+
+.container {
+  margin-top: 30px;
+}
+
+mat-card {
+  background: #ffffff;
+  border-left: 5px solid #1976d2;
+}
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #e9ecef;
+  padding: 15px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa;
+  padding-left: 30px;
+  color: #1976d2;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+app-passenger-count {
+  display: block;
+  margin-bottom: 20px;
+}
+
+app-passenger-card {
+  display: block;
+  margin-bottom: 15px;
+}

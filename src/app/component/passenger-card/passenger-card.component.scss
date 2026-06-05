@@ -1,0 +1,88 @@
+
+
+
+.form-control:disabled{
+    background-color: transparent;
+    opacity: 1;
+    border-color: transparent;
+    font-weight: bold;
+}
+
+.fullnamecontrol{
+    position: relative;
+
+    &::after{
+        content: '';
+        position: absolute;
+        background-color: red;
+        height: 15px;
+        width: 15px;
+        opacity: 1;
+        border-radius: 50%;
+        top: 11px;
+        left: -8px;
+    }
+}
+
+.fullnamecontrol.ischeck::after{
+    background-color: green;
+}
+mat-card {
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease-in-out;
+}
+
+mat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+mat-card-title {
+  padding: 10px;
+}
+
+.fullnamecontrol input {
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  background-color: transparent;
+}
+
+.fullnamecontrol input:disabled {
+  color: #333;
+  opacity: 1;
+  cursor: default;
+}
+
+.ischeck input {
+  color: #28a745;
+  font-weight: bold;
+}
+
+mat-card-content p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+mat-card-content strong {
+  color: #1976d2;
+}
+
+mat-card-actions {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+button {
+  border-radius: 20px;
+}
+.checked-card {
+  border-left: 6px solid #28a745;
+}
+
+.unchecked-card {
+  border-left: 6px solid #dc3545;
+}
